@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "protocol": "Bootstrap of the 318-image unseen gold holdout (SEED=2026), 4000 resamples",
+    "n": 318,
+    "generated_at": "2026-12-18 20:24:52"
+  },
+  "bootstrap_ci": {
+    "acc": {
+      "point": 0.8553,
+      "lo": 0.8176,
+      "hi": 0.8899
+    },
+    "macro_f1": {
+      "point": 0.8347,
+      "lo": 0.7897,
+      "hi": 0.8743
+    },
+    "qwk": {
+      "point": 0.8111,
+      "lo": 0.7446,
+      "hi": 0.8699
+    }
+  },
+  "confusion_3level": {
+    "labels": [
+      "healthy",
+      "bleached",
+      "dead"
+    ],
+    "matrix": [
+      [
+        128,
+        4,
+        0
+      ],
+      [
+        6,
+        93,
+        2
+      ],
+      [
+        9,
+        25,
+        51
+      ]
+    ]
+  },
+  "confusion_6level": {
+    "labels": [
+      "healthy",
+      "pale",
+      "partial",
+      "mostly",
+      "full",
+      "dead"
+    ],
+    "matrix": [
+      [
+        128,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        93,
+        2
+      ],
+      [
+        9,
+        0,
+        0,
+        0,
+        25,
+        51
+      ]
+    ]
+  },
+  "ordinal_error": {
+    "n_errors": 46,
+    "adjacent": 37,
+    "distant": 9,
+    "adjacent_fraction": 0.8043
+  },
+  "class_ci": {
+    "healthy": {
+      "n": 132,
+      "point": 0.9697,
+      "lo": 0.9394,
+      "hi": 0.9924
+    },
+    "bleached": {
+      "n": 101,
+      "point": 0.9208,
+      "lo": 0.8614,
+      "hi": 0.9703
+    },
+    "dead": {
+      "n": 85,
+      "point": 0.6,
+      "lo": 0.4941,
+      "hi": 0.7059
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "E1_gold_holdout_protocol_v3_MAIN": {
+    "acc": 0.8553459048271179,
+    "macro_f1": 0.8347067477268295,
+    "precision": 0.873221376005168,
+    "recall": 0.8301630163016301,
+    "qwk": 0.8110747595097417,
+    "exact_level_acc": 0.8553459048271179,
+    "mae_class": 0.3522012531757355,
+    "mae_regression": 0.8680721521377563,
+    "ece": 0.3698,
+    "T_fitted": 7.249,
+    "ece_calibrated": 0.1557,
+    "aurc": 0.3854,
+    "coverage_at_acc95": 0.1006,
+    "coverage_at_acc90": 0.1164,
+    "coverage_at_acc85": 0.1415,
+    "coverage_at_acc80": 0.173,
+    "per_class": {
+      "healthy": {
+        "n": 132,
+        "acc": 0.9696969985961914
+      },
+      "bleached": {
+        "n": 101,
+        "acc": 0.9207921028137207
+      },
+      "dead": {
+        "n": 85,
+        "acc": 0.6000000238418579
+      }
+    },
+    "n_train": 1280,
+    "n_val": 318,
+    "n_weak_train": 9711
+  },
+  "meta": {
+    "protocol": "gold 80/20 stratified holdout (SEED=2026), gold weight x2 + weak x1, eval on unseen 20% gold",
+    "generated_at": "2026-12-18 16:43:31"
+  }
+}

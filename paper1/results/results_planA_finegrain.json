@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "protocol": "weak labels collapsed to 3 levels; same splits; inner-val select; holdout once",
+    "selected_config": "3lvl_ext",
+    "generated_at": "2026-12-19 01:20:25"
+  },
+  "inner_val_results": {
+    "3lvl": {
+      "acc": 0.8503937125205994,
+      "macro_f1": 0.8458218346053398,
+      "qwk": 0.8025922471722027
+    },
+    "3lvl_ext": {
+      "acc": 0.874015748500824,
+      "macro_f1": 0.8704726534609298,
+      "qwk": 0.835921312434488
+    },
+    "3lvl_ext_du2": {
+      "acc": 0.8464567065238953,
+      "macro_f1": 0.8409083822910727,
+      "qwk": 0.8225554805206902
+    }
+  },
+  "holdout": {
+    "acc": 0.8459119200706482,
+    "macro_f1": 0.8400616695261908,
+    "qwk": 0.8001336579311662,
+    "per_class": {
+      "healthy": {
+        "n": 132,
+        "acc": 0.8712121248245239
+      },
+      "bleached": {
+        "n": 101,
+        "acc": 0.9108911156654358
+      },
+      "dead": {
+        "n": 85,
+        "acc": 0.729411780834198
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-19 01:20:25",
+  "comparison_table": [
+    {
+      "variant": "6-level ordinal (weak, no ext) [published E1]",
+      "acc": 0.8553459048271179,
+      "macro_f1": 0.8347067477268295,
+      "qwk": 0.8110747595097417,
+      "dead_acc": 0.6000000238418579
+    },
+    {
+      "variant": "6-level ordinal + coralscapes dead ext [v2]",
+      "acc": 0.8616352081298828,
+      "macro_f1": 0.8529148899418066,
+      "qwk": 0.8271459842218924,
+      "dead_acc": null
+    },
+    {
+      "variant": "3-level collapsed supervision (Plan A ablation)",
+      "acc": 0.8459119200706482,
+      "macro_f1": 0.8400616695261908,
+      "qwk": 0.8001336579311662,
+      "dead_acc": null
+    }
+  ],
+  "note": "All variants share identical holdout split (SEED=2026); each evaluated once; 6-level vs 3-level supervision difference isolates the fine-grained ordinal signal."
+}
